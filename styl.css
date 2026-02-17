@@ -1,0 +1,11 @@
+.row { margin-top: 6px; }
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 16px;
+  background: white;
+}
+.ftin { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+

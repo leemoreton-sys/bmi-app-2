@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>BMI Calculator</h1>
+
+    <div class="grid">
+      <label>
+        Height
+        <div class="row">
+          <select id="heightUnit">
+            <option value="cm" selected>cm</option>
+            <option value="ftin">ft / in</option>
+          </select>
+        </div>
+
+        <div id="heightCmWrap">
+          <input id="heightCm" inputmode="decimal" placeholder="e.g., 173" />
+        </div>
+
+        <div id="heightFtinWrap" class="ftin" style="display:none;">
+          <input id="heightFt" inputmode="numeric" placeholder="ft" />
+          <input id="heightIn" inputmode="numeric" placeholder="in" />
+        </div>
+      </label>
+
+      <label>
+        Weight
+        <div class="row">
+          <select id="weightUnit">
+            <option value="kg" selected>kg</option>
+            <option value="lb">lb</option>
+          </select>
+        </div>
+        <input id="weight" inputmode="decimal" placeholder="e.g., 100" />
+      </label>
+    </div>
+
+    <button id="calc">Calculate</button>
+    <div id="result" class="result" aria-live="polite"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
